@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ronda Marocaine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎴 Ronda Marocaine</h1>
+
+<div id="scoreBoard">
+  🧑 Joueur: <span id="pScore">0</span>
+  🤖 IA: <span id="aiScore">0</span>
+</div>
+
+<h2 id="turnText">Ton tour</h2>
+<p id="msg"></p>
+
+<div id="aiZone">
+  <h3>🤖 IA</h3>
+  <div id="aiHand"></div>
+</div>
+
+<div id="table"></div>
+
+<div id="playerZone">
+  <h3>🧑 Toi</h3>
+  <div id="playerHand"></div>
+</div>
+  <button onclick="playTurn()">Jouer</button>
+
+  <script src="game.js"></script>
+</body>
+</html>
